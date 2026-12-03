@@ -1,0 +1,5 @@
+# to re-run the audit and tests
+-r requirements.txt
+duckdb==2.0.0
+pytest
+python-stdnum

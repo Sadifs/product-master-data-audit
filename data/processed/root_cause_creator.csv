@@ -1,0 +1,28 @@
+creator,records,blocked_records,issue_rate,blocking_rate
+org-eu-ecolabel-test,7396,7344,1.0,0.993
+smoothie-app,7250,5714,0.972,0.788
+openfoodfacts-contributors,3495,1236,0.925,0.354
+Individual contributor 5,677,613,0.999,0.905
+org-systeme-u,534,522,0.998,0.978
+Individual contributor 9,334,281,0.997,0.841
+kiliweb,5902,231,0.988,0.039
+Individual contributor 11,213,188,1.0,0.883
+foodless,1754,158,0.921,0.09
+Individual contributor 2,775,157,0.996,0.203
+product-scan-com,301,87,0.997,0.289
+Individual contributor 1,3370,78,0.99,0.023
+date-limite-app,432,54,0.961,0.125
+xpiry,2776,46,0.984,0.017
+Individual contributor 10,334,32,0.545,0.096
+Individual contributor 3,732,30,0.843,0.041
+Individual contributor 12,211,24,0.957,0.114
+prepperapp,1082,18,0.902,0.017
+Individual contributor 8,356,7,0.98,0.02
+Individual contributor 7,449,3,0.973,0.007
+org-database-fr-datagouv-indice-rep,1498,1,1.0,0.001
+Individual contributor 13,200,1,0.93,0.005
+Individual contributor 6,638,0,0.98,0.0
+org-auchan-apaw,1258,0,0.749,0.0
+Individual contributor 4,703,0,0.905,0.0
+org-unilever-france-gms,221,0,0.167,0.0
+tradukt-app,1014,0,0.999,0.0

@@ -1,0 +1,7 @@
+data/raw/
+__pycache__/
+.venv/
+.pytest_cache/
+data/processed/exceptions_log.csv
+data/processed/item_master_clean.csv
+uv.lock
