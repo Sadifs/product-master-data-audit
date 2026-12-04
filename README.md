@@ -1,5 +1,7 @@
 # Product Master Data Quality Audit
 
+**Live dashboard: [sadaf-master-data-audit.streamlit.app](https://sadaf-master-data-audit.streamlit.app)**
+
 A data quality audit of a real, messy product catalog: **51,514 consumer products** from
 the public [Open Products Facts](https://world.openproductsfacts.org) database, checked
 against written [data standards](docs/data_standards.md) the way a master data team would
